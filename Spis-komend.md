@@ -1,0 +1,4 @@
+# Opis komend
+## Master
+* Oskar
+
