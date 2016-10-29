@@ -35,25 +35,9 @@ Program działa w środowisku Python wykorzystując dodatkowe pakiety takie jak:
 		- Wybranie nadajnika
 		- Ustawienie ilości urządzeń oraz modułów
 		- Zaakceptowanie lub anulowanie operacji
-
-
-
-		
-
-
-
-
-
-		
-
-
-
-
-
-
-
-
 	
+[[https://goo.gl/photos/nbwRHZVitTSGL37Y7]]
+
 	Jeżeli naciśniemy przycisk „Auto set” program automatycznie wykona próbe wykrycia ilości urządzeń i modułów
 	
 
@@ -67,5 +51,6 @@ Program działa w środowisku Python wykorzystując dodatkowe pakiety takie jak:
 - Sekcja zdalnej zmiany adresu – Uruchamia okno do zmiany adresu w danym odbiorniku. Wymagane jest aby podczas zmiany adresu, adres aktualny urządzenia był podany w sekcji wyboru adresu. Inaczej nie wykona poprawnie komendy.
 - Sekcja wyboru adresu – Zmiana obsługiwanego adresu całego modułu
 
+[[https://goo.gl/photos/av9mFYtGEgmpyNM19]]
 
 
