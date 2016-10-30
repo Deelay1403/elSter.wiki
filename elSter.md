@@ -1,5 +1,5 @@
 # Wprowadzenie
-System elSter z założenia ma sterować urządzeniami wykonawczymi tzw. [Slave'ami](#slave) za pomocą [Mastera](#master), co nie znaczy że [slave](#slave) nie mogą być autonomiczne, urządzenia te potrafią komunikować się z [modułami](#modu%C5%82y) na magistarli I&sup2;C. Każdy [moduł](#modu%C5%82y) może wykonywać inną funkcję od RTC przez czujnik temperatury po sterownik wysokiego napięcia. Moduł komunikacyjny jest sterowany za pomocą [komend](https://github.com/Deelay1403/elSter/wiki/Spis-komend)
+System elSter z założenia ma sterować urządzeniami wykonawczymi tzw. [Slave'ami](#slave) za pomocą [Mastera](#master), co nie znaczy że [slave](#slave) nie mogą być autonomiczne wręcz przeciwnie, to one decydują o tym jak te dane przetworzyć i kogo powiadomić. Urządzenia te potrafią komunikować się z [modułami](#modu%C5%82y) po magistarli I&sup2;C po wcześniejszym wprowadzeniu danych o tych modułach i skonfigurowaniu ich - to wszystko zostaje wykonywane w dedykowanej [aplikacji](#software). Każdy [moduł](#modu%C5%82y) może wykonywać inną funkcję od RTC przez czujnik temperatury po sterownik wysokiego napięcia - oczywiście moduły można łączyć. Moduł komunikacyjny jest sterowany za pomocą [komend](https://github.com/Deelay1403/elSter/wiki/Spis-komend).
 
 # Hardware
 * <h3>Master</h3>
@@ -15,3 +15,4 @@ Slave jest sercem całego systemu, są to urządzenia podobne do mastera, lecz r
 * RTC
 
 # Software
+git jest pomocny xD
