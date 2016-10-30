@@ -3,7 +3,7 @@ System elSter z założenia ma sterować urządzeniami wykonawczymi tzw. [Slave'
 
 # Hardware
 * <h3>Master</h3>
-Master czyli moduł komunikacyjny zawiera w sobie mikrokontroler ATmega168 i transmiter NRF24L01+, jego głównym zadaniem jest obsługa slave'ów, przeprogramowywanie ich i komunikacja z [aplikacją](#software) poprzez port szeregowy
+Master czyli moduł komunikacyjny zawiera w sobie mikrokontroler ATmega168 i transmiter NRF24L01+, jego głównym zadaniem jest obsługa slave'ów, przeprogramowywanie ich i komunikacja z [aplikacją](#software) poprzez port szeregowy lub bezpośrednie podłączenie modułu pod router przy pomocy przewodu ethernetowego.
 * <h3>Slave</h3>
 Slave jest sercem całego systemu, są to urządzenia podobne do mastera, lecz różnią się tym iż pracują one "w terenie" i mają wyprowadzoną magistralę do obsługi innych modułów
 
