@@ -16,7 +16,7 @@ Slave jest sercem całego systemu, są to urządzenia podobne do mastera, lecz r
 
 # Software
 Aplikacja pozwala na:
-1. Zdalną zmianę adresów slave'ów.
+<h4>1. </h4>Zdalną zmianę adresów slave'ów.
 2. Przygotowywanie oprogramowania pod konkretny zestaw modułów, po czym zaprogramowanie każdego slave'a.
 3. Sprawdzenie poziomu naładowania baterii w slave'ach.
 4. Zarządzanie stanami wyjść modułu wyskoiego napięcia (WN) przy pomocy zaawansowanej konsoli.
