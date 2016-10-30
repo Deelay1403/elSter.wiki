@@ -15,4 +15,9 @@ Slave jest sercem całego systemu, są to urządzenia podobne do mastera, lecz r
 * RTC
 
 # Software
-git jest pomocny xD
+Aplikacja pozwala na:
+1. Zdalną zmianę adresów slave'ów.
+2. Przygotowywanie oprogramowania pod konkretny zestaw modułów, po czym zaprogramowanie każdego slave'a.
+3. Sprawdzenie poziomu naładowania baterii w slave'ach.
+4. Zarządzanie stanami wyjść modułu wyskoiego napięcia (WN) przy pomocy zaawansowanej konsoli.
+5. Tworzenie tzw. scen, czyli konkretnych sekwencji zmiany stanów pinów na module WN, które mogą okazać się przydatne np. w teatrze
